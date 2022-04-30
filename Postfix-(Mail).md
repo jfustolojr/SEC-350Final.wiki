@@ -1,5 +1,6 @@
 # Postfix
 ## Installation
+* Install postfix
 `sudo apt-get install postfix`
 * Select "Internet Site"
 * Set system mail name
