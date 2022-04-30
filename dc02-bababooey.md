@@ -20,6 +20,8 @@
   * Leave any other options as default (Do not worry about "delegation for DNS servers" Errors)
   * Install
 
+# DNS DNS DNS DNS DNS DNS DNS DNS DNS - DON'T EVENT THINK ABOUT SKIPPING THIS!!!!!!!!!!!!
+
 # Create Simple Shared Folder
   * Within Server Manager, go to File and Storage Services 
   * Shares 
