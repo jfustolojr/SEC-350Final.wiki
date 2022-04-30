@@ -18,6 +18,14 @@
 # Dashboards
 There are many ways to create a dashboards - they are a convenient way to display log information. The best way to create a good dashboard is start with a working Stream. This will limit your logs to what you are interested in and want to see. Below is an example of Failed Logons to DC's
 ## How to Create a Dashboard
+### Part 1 - Widget & Filter
 1. Select Dashboards>Create
 2. Click the plus on the left hand side, and select Aggregation
+3. Edit the Widget
+4. Use the Failed Logon Stream as search filter
+### Part 2 - Display and Visuals
+There are several ways to view logs in Dashboards for this example we will use Single Number Display, Bar Graph, and Pie Chart.
+1. 
+2. 
 3. 
+
