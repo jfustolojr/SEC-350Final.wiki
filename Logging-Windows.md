@@ -1,10 +1,8 @@
 # Sysmon
 ## Download Sysmon
 [Sysmon](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon)
-
 ## Download SwiftOnSecurity config
 [sysmon-config](https://github.com/SwiftOnSecurity/sysmon-config/blob/master/sysmonconfig-export.xml)
-
 ## Install Sysmon
 ``` sysmon.exe -accepteula -i sysmonconfig.xml ```
 
