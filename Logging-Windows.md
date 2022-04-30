@@ -1,1 +1,1 @@
-a
+# Graylog Sidecar
