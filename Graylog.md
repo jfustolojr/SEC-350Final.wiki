@@ -1,18 +1,23 @@
 # [Sidecars](https://github.com/jfustolojr/SEC-350Final/wiki/Logging-Windows#graylog-sidecar)
 
 # Inputs 
-## How to create an Input
+## How to Create an Input
 1. Go to System>Inputs
 2. Choose Input (ex. Beats)
 3. Bind address 0.0.0.0 with [port]
 
 # Streams 
-## How to create a Stream
+## How to Create a Stream
 1. Start with a log you want to build a stream off of (ex. Failed Logons for DC's)
 2. load a message that will help build a stream (failed logon log)
 3. Add Stream Rule
   a. Add rules that will match your preloaded message, and not match ones you do not want (ex. event code match 4625, logon type 2, and source must be a DC)
-
-# Sidecars 
+4. Turn on Stream and Use it 
+5. Confirm logs match stream or add more rules
 
 # Dashboards
+There are many ways to create a dashboards - they are a convenient way to display log information. The best way to create a good dashboard is start with a working Stream. This will limit your logs to what you are interested in and want to see. Below is an example of Failed Logons to DC's
+## How to Create a Dashboard
+1. Select Dashboards>Create
+2. Click the plus on the left hand side, and select Aggregation
+3. 
