@@ -60,5 +60,3 @@
       firewall-cmd --add-port=1514/udp --permanent
       firewall-cmd --reload
       ```
-  * Modify client
-    * Append port 1514 to client config
