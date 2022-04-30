@@ -1,6 +1,6 @@
 # Sysmon
   * Download [Sysmon](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon)
-  * Download SwiftOnSecurity [config](https://github.com/SwiftOnSecurity/sysmon-config/blob/master/sysmonconfig-export.xml)
+  * Download SwiftOnSecurity's [config](https://github.com/SwiftOnSecurity/sysmon-config/blob/master/sysmonconfig-export.xml)
   * Install Sysmon - ``` sysmon.exe -accepteula -i sysmonconfig.xml ```
 
 # Graylog Sidecar
