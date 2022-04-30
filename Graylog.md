@@ -1,12 +1,14 @@
 # [Sidecars](https://github.com/jfustolojr/SEC-350Final/wiki/Logging-Windows#graylog-sidecar)
 
 # Inputs 
+This is how logs come into graylog
 ## How to Create an Input
 1. Go to System>Inputs
 2. Choose Input (ex. Beats)
 3. Bind address 0.0.0.0 with [port]
 
 # Streams 
+These help you create log filters, helps look for specific logs
 ## How to Create a Stream
 1. Start with a log you want to build a stream off of (ex. Failed Logons for DC's)
 2. load a message that will help build a stream (failed logon log)
