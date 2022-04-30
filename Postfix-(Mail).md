@@ -29,3 +29,13 @@ smtp_tls_CAfile = /etc/ssl/certs/ca-certificates.crt
 * Restart postfix
 
 `sudo systemctl restart postfix`
+
+## Sending an email
+* Use the following command
+
+```
+sendmail emai@address
+Subject: 
+body
+```
+* Press Ctrl+D to send
