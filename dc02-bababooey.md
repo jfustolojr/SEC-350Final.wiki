@@ -21,6 +21,10 @@
   * Install
 
 # DNS DNS DNS DNS DNS DNS DNS DNS DNS - DON'T EVENT THINK ABOUT SKIPPING THIS!!!!!!!!!!!!
+ * Within Server Manager, go to Tools>DNS
+ * Create Forward Lookup Zone for [domain] if not created already
+ * Create Reverse Look up Zones for LAN, DMZ, MGMT
+ * Add entries for hosts that will not be joining the Domain
 
 # Create Simple Shared Folder
   * Within Server Manager, go to File and Storage Services 
