@@ -1,8 +1,3 @@
-# Install ADDS
-  * ```Add-WindowsFeature AD-Domain-Services```
-  * Set DC, Domain Name, and Install DNS
-    * ```Install-ADDSForest -DomainName [domain] -InstallDNS```
-
 # Sync Windows Server Time
   *  Retrieve latest config 
      * ```w32tm /config /syncfromflags:manual /manualpeerlist:pool.ntp.org```
@@ -24,4 +19,9 @@
     * ```E```
   * Enable NLA
     * ```1```
+
+# Install ADDS
+  * ```Add-WindowsFeature AD-Domain-Services```
+  * Set DC, Domain Name, and Install DNS
+    * ```Install-ADDSForest -DomainName [domain] -InstallDNS```
 
