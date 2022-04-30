@@ -25,7 +25,7 @@ There are many ways to create a dashboards - they are a convenient way to displa
 4. Use the Failed Logon Stream as search filter
 ### Part 2 - Display and Visuals
 There are several ways to view logs in Dashboards for this example we will use Single Number Display, Bar Graph, and Pie Chart.
-1. asd
-2. ss
-3. da 
+1. 
+2. 
+3.  
 
