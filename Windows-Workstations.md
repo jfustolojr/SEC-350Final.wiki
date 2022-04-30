@@ -15,3 +15,5 @@
   * Within Control Panel, go to System and Security>System
   * Under Computer name, domain, and workgroup, go to Change settings
   * Join Domain
+
+# [Logging](https://github.com/jfustolojr/SEC-350Final/wiki/Logging-Windows)
