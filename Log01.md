@@ -1,13 +1,7 @@
 # Syslog
   ## Custom Drop-In File - rsyslog
-  * Drop in [this](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf) custom file for rsyslog
+  * Drop in [this](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf) custom file to ```/etc/rsyslod.d/04-sec350.conf```
     * This configuration file will dynamically create and name files based upon hostname, date and process name. Input over udp 514 is associated with the RemoteDevice ruleset which in turn uses the dynamic template configuration called “DynFile”.
-
-  * Allow Ports through Firewall (Will be used for sidecars)
-  * ```
-    sudo firewall-cmd --add-port=1514/udp --add-port=1514/tcp --permanent
-    sudo firewall-cmd --reload
-    ```
 
 # Graylog Installation
 ##  Dependencies
