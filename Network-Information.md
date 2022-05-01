@@ -6,6 +6,7 @@
 | 172.16.200.0/28 | MGMT |
 
 - [x] = Domain Joined
+
 | Host Name | IP Address | Network | 
 | ------------- | ------------- | ------------- | 
 | fw01-bababooey | 10.0.17.104, 172.16.[50.150.200].1 | WAN,DMZ,LAN,MGMT |
