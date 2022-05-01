@@ -5,7 +5,6 @@
 | 172.16.150.0/24 | LAN |
 | 172.16.200.0/28 | MGMT |
 
-- [x] = Domain Joined
 
 | Host Name | IP Address | Network | 
 | ------------- | ------------- | ------------- | 
@@ -19,3 +18,4 @@
 | wwks1-bababooey | 172.16.150.5 | LAN | 
 | wwks2-bababooey | 172.16.150.6 | LAN | 
 | ftp01-bababooey | 172.16.150.10 | LAN |
+- [x] = Domain Joined
