@@ -1,4 +1,4 @@
-| Hostname | CIDR | Network |
+**| Hostname | CIDR | Network |**
 | ------------- | ------------- | ------------- |
 | **NETWORK RANGE** | 10.0.17.0/24 | WAN |
 | fw01-bababooey | 10.0.17.104 | WAN |
