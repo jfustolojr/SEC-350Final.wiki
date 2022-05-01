@@ -1,7 +1,26 @@
+# ADDS Logging
+1. Navigate to Group Policy Management. Within Server Manager click Tools>Group Policy Management
+2. Under the Domain Controller, edit the Default Domain Policy
+3. Navigate to Computer Configuration>Policies>Windows Settings>Security Settings>Local Policies>Audit Policy and set the following:
+  * Audit account management: "Success"
+  * Audit directory service access: "Success"
+  * Audit logon events: "Success" and "Failure"
+4. Navigate to Computer Configuration>Policies>Windows Settings>Security Settings>Advanced Audit Policy>Audit Policy and set the following:
+  * Account Management
+    * Audit Computer Account Management: "Success"
+    * Audit Distribution Group Management: "Success"
+    * Audit Security Group Management: "Success"
+    * Audit User Account Management: "Success"
+  * DS Access
+    * Audit Directory Service Access: "Success"
+  * Logon/Logoff
+    * Audit Logoff: "Success"
+    * Audit Logon: "Success"
+
 # Sysmon
-  * Download [Sysmon](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon)
-  * Download SwiftOnSecurity's [config](https://github.com/SwiftOnSecurity/sysmon-config/blob/master/sysmonconfig-export.xml)
-  * Install Sysmon - ``` sysmon.exe -accepteula -i sysmonconfig.xml ```
+1. Download [Sysmon](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon)
+2. Download SwiftOnSecurity's [config](https://github.com/SwiftOnSecurity/sysmon-config/blob/master/sysmonconfig-export.xml)
+3. Install Sysmon - ``` sysmon.exe -accepteula -i sysmonconfig.xml ```
 
 # Graylog Sidecar
 ## Prerequisites
