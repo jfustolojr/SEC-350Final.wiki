@@ -10,4 +10,11 @@
 | ------------- | ------------- | ------------- |
 | fw01-bababooey | 10.0.17.104, 172.16.[50.150.200].1 | WAN,DMZ,LAN,MGMT |
 | rw01-bababooey | 10.0.17.54 | WAN |
-| dc01-bababooey | 172.16. |  |
+| dc01-bababooey | 172.16.200.10 | MGMT |
+| dc02-bababooey | 172.16.200.11 | MGMT |
+| log01-bababooey | 172.16.200.12 | MGMT |
+| mail01-bababooey | 172.16.50.3 | DMZ |
+| jump-bababooey | 172.16.50.2 | DMZ |
+| wwks1-bababooey | 172.16.150.5 | LAN |
+| wwks2-bababooey | 172.16.150.6 | LAN |
+| ftp01-bababooey | 172.16.150.10 | LAN |
