@@ -35,4 +35,4 @@ There are several ways to view logs in Dashboards for this example we will use S
 4. Group By is going to be different depending on your Visualization. It is best to have log open so you can reference it
     * Single Number you do not need one as it will count all Failed Logons
     * Bar Graph & Pie Chart you can group by Username or Source 
-5. There are many other ways to view logs such as data tables. 
+5. There are many other ways to view logs
