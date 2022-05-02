@@ -1,4 +1,4 @@
-# Use this for all rsyslog clients sending to Graylog and modify accordingly
+##  Use this for all rsyslog clients sending to Graylog and modify accordingly
 ```
 # Used to send User logs
 user.notice @172.16.200.12:1514;RSYSLOG_SyslogProtocol23Format
